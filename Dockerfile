@@ -14,4 +14,4 @@ RUN uv sync --frozen --no-dev
 COPY . .
 
 #start command 
-CMD ["sh", "-c", "uv run uvicorn main:app --host 0.0.0.0 --port $PORT"]
+CMD ["sh", "-c", "uv run uvicorn backend.main:app --host 0.0.0.0 --port $PORT"]
