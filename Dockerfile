@@ -1,7 +1,7 @@
 FROM python:3.12-slim
 
 # bring in uv (no pip needed)
-COPY --from=ghcr.io/astral-sh/uv:latest /bin/uv /bin/uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:latest /bin/uv /bin/
 
 WORKDIR /app
 
