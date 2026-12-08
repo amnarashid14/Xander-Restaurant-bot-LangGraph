@@ -1,0 +1,10 @@
+.env
+.venv/
+class/
+data/
+__pycache__/
+.pytest_cache/
+.agents/
+.skill-lock.json
+.vscode/
+
