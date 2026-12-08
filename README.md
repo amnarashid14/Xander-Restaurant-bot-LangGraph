@@ -2,6 +2,13 @@
 
 A customer support chatbot for Xander Restaurant (a demo restaurant). A FastAPI + LangGraph backend runs the agents, and a Next.js app provides the chat UI.
 
+![Demo Picture](image/Demo-pic-of-site.png)
+
+## Live Links
+https://xander-restaurant-bot-lang-graph.vercel.app/
+- **Frontend:** [https://xander-restaurant-bot-lang-graph.vercel.app/](https://xander-restaurant-bot-lang-graph.vercel.app/)
+- **Backend API:** [https://agent-development-team-langgraph-production.up.railway.app](https://agent-development-team-langgraph-production.up.railway.app/) (Swagger docs at `/docs`)
+
 ## What it is for
 
 | A customer asks about | What happens |
