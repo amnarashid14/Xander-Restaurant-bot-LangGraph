@@ -3,7 +3,8 @@ FROM python:3.12-slim
 # bring in uv (no pip needed)
 COPY --from=ghcr.io/astral-sh/uv:latest /bin/uv /bin/
 
-WORKDIR /app
+#where your backend code is
+WORKDIR /app/backend
 
 # copy dependency files first, then install
 COPY pyproject.toml uv.lock ./
@@ -12,4 +13,5 @@ RUN uv sync --frozen --no-dev
 # now copy the rest of your code
 COPY . .
 
-CMD uv run uvicorn main:app --host 0.0.0.0 --port $PORT
+#start command 
+CMD ["sh", "-c", "uv run uvicorn main:app --host 0.0.0.0 --port $PORT"]
