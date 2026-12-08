@@ -17,4 +17,5 @@ COPY . .
 # CMD ["sh", "-c", "pwd && ls -la && ls -la backend"]
 EXPOSE 8000
 #start command 
-CMD ["sh", "-c", "uv run uvicorn --app-dir backend main:app --host 0.0.0.0 --port $PORT"]
+CMD ["uv", "run", "python", "start.py"]
+# CMD ["sh", "-c", "uv run uvicorn --app-dir backend main:app --host 0.0.0.0 --port $PORT"]
