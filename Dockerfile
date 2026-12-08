@@ -13,5 +13,8 @@ RUN uv sync --frozen --no-dev
 # now copy the rest of your code
 COPY . .
 
+#listing backend's file
+CMD ["sh", "-c", "pwd && ls -la && ls -la backend"]
+
 #start command 
-CMD ["sh", "-c", "uv run uvicorn backend.main:app --host 0.0.0.0 --port $PORT"]
+# CMD ["sh", "-c", "uv run uvicorn --app-dir backend main:app --host 0.0.0.0 --port $PORT"]

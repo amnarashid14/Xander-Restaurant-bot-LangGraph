@@ -1,0 +1,38 @@
+# Virtual environments (uv creates its own inside the container)
+.venv/
+venv/
+env/
+
+# Secrets (set these in Railway > Variables instead)
+.env
+.env.*
+*.pem
+*.key
+
+# Git and editor files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Python cache and build junk
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Frontend files (only if this container is just the backend)
+node_modules/
+.next/
+
+# Docker and docs (not needed inside the image)
+Dockerfile
